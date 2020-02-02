@@ -1,4 +1,4 @@
-Meting插件不会解析文章之外的短代码，所以需要参考MetingJS的格式自己写，这里有两个坑。
+Meting插件不会解析文章之外的短代码，所以需要参考MetingJS的格式自己写，这里有三个坑。
 
 1. MetingJS版本
 
@@ -25,3 +25,7 @@ Meting插件不会解析文章之外的短代码，所以需要参考MetingJS的
       那么`XXX`就是`md5(ZigZagKneteaseplaylist689819588ZigZagK)`，即`b5aebdabc4b5d3720d47f5fd1077445a`。
 
    第一种比较方便，第二种比较麻烦但是可以使用自己的API以及缓存功能。
+
+3. 切换页面时停止播放
+
+   需要替换插件中的`Meting.min.js`，参考[这里](https://github.com/MoePlayer/APlayer-Typecho/pull/60)。
