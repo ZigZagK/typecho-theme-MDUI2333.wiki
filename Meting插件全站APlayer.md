@@ -11,7 +11,7 @@ Meting插件不会解析文章之外的短代码，所以需要参考MetingJS的
    解决方法有两种：
 
    1. 使用METO的API`https://api.i-meto.com/meting/api?server=:server&type=:type&id=:id&r=:r`或其他没有接口保护的API。
-   2. 在参数中加上`data-auth=XXX`，`XXX`的生成规则为`md5(salt + data-server + data-type + data-id + salt)`。其中`salt`表示Meting插件设置中接口保护的字符串，`data-server,data-type,data-id`即APlayer代码中的参数。
+   2. 在参数中加上`data-auth=XXX`，`XXX`的生成规则为`md5(salt + data-server + data-type + data-id + salt)`。其中`salt`表示Meting插件设置中接口保护的字符串，`data-server,data-type,data-id`即APlayer代码中的参数，`md5()`表示`md5`加密。
 
       举个例子，如果`salt`为`ZigZagK`：
       ```html
@@ -22,6 +22,6 @@ Meting插件不会解析文章之外的短代码，所以需要参考MetingJS的
           data-auth="XXX">
       </div>
       ```
-      那么`XXX`就是`md5(ZigZagKneteaseplaylist689819588ZigZagK)`。
+      那么`XXX`就是`md5(ZigZagKneteaseplaylist689819588ZigZagK)`，即`b5aebdabc4b5d3720d47f5fd1077445a`。
 
    第一种比较方便，第二种比较麻烦但是可以使用自己的API以及缓存功能。
