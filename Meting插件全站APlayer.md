@@ -30,4 +30,6 @@ Meting插件不会解析文章之外的短代码，所以需要参考MetingJS的
 
 3. 切换页面时停止播放
 
+   **注：请使用配套版的[Meting](https://github.com/ZigZagK/APlayer-Typecho)插件，已经进行了替换。**
+
    需要替换插件中的`Meting.min.js`，参考[这里](https://github.com/MoePlayer/APlayer-Typecho/pull/60)。
